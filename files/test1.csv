@@ -1,8 +1,9 @@
-Life	23
-Birth	3
-X Dim Scale	100
-Y Dim Scale	100
-Color Background	16448250
-Color Active	0
-X Dim Real	696
-Y Dim Real	696
+Life	23																																																	
+Birth	3																																																	
+X Dim Scale	50																																																	
+Y Dim Scale	50																																																	
+Color Background	16448250																																																	
+Color Active	0																																																	
+X Dim Real	696																																																	
+Y Dim Real	696																																																	
+Init condition	0	0	0	63	63	63	63	63	63	63	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
